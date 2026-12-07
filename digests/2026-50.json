@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "week": "2026-W50",
+  "window": {
+    "since": "2026-11-29",
+    "until": "2026-12-07"
+  },
+  "mode": "no-ai",
+  "generated_by": "no-ai",
+  "icp": {
+    "name": "Ledgerly",
+    "config_sha256": "0c3a5d5e5015adc50b1e028d0832c2f4be493cfa3e5d230b7766532b3e7c0eef"
+  },
+  "nothing_relevant": false,
+  "entries": [
+    {
+      "kind": "no-ai",
+      "id": "fr:JORFTEXT000055194799",
+      "market": "FR",
+      "doc_type": "Décret",
+      "title_original": "Décret n° 2026-1129 du 2 décembre 2026 incluant la contribution de l'employeur aux garanties complémentaires des salariés dans les revenus professionnels pris en compte pour déterminer le montant du revenu de solidarité active et de la prime d'activité",
+      "published": "2026-12-05",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799",
+      "matched_keywords": [
+        "employeur*",
+        "salarié*"
+      ],
+      "matched_codes": []
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25614",
+      "market": "ES",
+      "doc_type": "Resolución",
+      "title_original": "Resolución de 20 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo del Grupo de empresas LIDL, compuesto por LIDL Supermercados, SAU, y Fulfilment Center International, SLU.",
+      "published": "2026-12-05",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25614",
+      "matched_keywords": [
+        "convenio colectivo"
+      ],
+      "matched_codes": []
+    },
+    {
+      "kind": "no-ai",
+      "id": "eu:32026D2687",
+      "market": "EU",
+      "doc_type": "Decision",
+      "title_original": "Council Decision (CFSP) 2026/2687 of 3 December 2026 amending Decision (CFSP) 2024/3116 on the European Security and Defence College",
+      "published": "2026-12-04",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2687",
+      "matched_keywords": [
+        "vocational"
+      ],
+      "matched_codes": []
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25539",
+      "market": "ES",
+      "doc_type": "Resolución",
+      "title_original": "Resolución de 25 noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el X Convenio colectivo del Grupo Prisa Radio.",
+      "published": "2026-12-04",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25539",
+      "matched_keywords": [
+        "convenio colectivo"
+      ],
+      "matched_codes": [
+        "materia:1684"
+      ]
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25538",
+      "market": "ES",
+      "doc_type": "Resolución",
+      "title_original": "Resolución de 25 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el VI Convenio colectivo de Air Nostrum Líneas Aéreas del Mediterráneo, SAU, (personal de oficinas).",
+      "published": "2026-12-04",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25538",
+      "matched_keywords": [
+        "convenio colectivo"
+      ],
+      "matched_codes": [
+        "materia:1684"
+      ]
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25537",
+      "market": "ES",
+      "doc_type": "Resolución",
+      "title_original": "Resolución de 25 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el II Convenio colectivo de Telefónica Cybersecurity & Cloud Tech, SL.",
+      "published": "2026-12-04",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25537",
+      "matched_keywords": [
+        "convenio colectivo"
+      ],
+      "matched_codes": [
+        "materia:1684"
+      ]
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25536",
+      "market": "ES",
+      "doc_type": "Resolución",
+      "title_original": "Resolución de 25 noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de CTC Externalizacion, SLU.",
+      "published": "2026-12-04",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25536",
+      "matched_keywords": [
+        "convenio colectivo"
+      ],
+      "matched_codes": [
+        "materia:1684"
+      ]
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25535",
+      "market": "ES",
+      "doc_type": "Resolución",
+      "title_original": "Resolución de 25 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de prórroga, hasta el 31 de diciembre de 2027, y la revisión salarial para el año 2027 del Convenio colectivo de Pirelli Neumáticos, SAU.",
+      "published": "2026-12-04",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25535",
+      "matched_keywords": [
+        "convenio colectivo",
+        "salari*"
+      ],
+      "matched_codes": [
+        "materia:1684"
+      ]
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25443",
+      "market": "ES",
+      "doc_type": "Resolución",
+      "title_original": "Resolución de 20 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo mediante el que se aprueba la revisión salarial para los años 2026, 2027, 2028 y 2029 del VII Convenio colectivo de Patentes Talgo, SLU.",
+      "published": "2026-12-03",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25443",
+      "matched_keywords": [
+        "convenio colectivo",
+        "salari*"
+      ],
+      "matched_codes": [
+        "materia:1684"
+      ]
+    },
+    {
+      "kind": "no-ai",
+      "id": "es:BOE-A-2026-25356",
+      "market": "ES",
+      "doc_type": "Acuerdo",
+      "title_original": "Acuerdo de 25 de noviembre de 2026, del Pleno del Consejo General del Poder Judicial, sobre adaptación del derecho a la reducción de jornada de los miembros de la Carrera Judicial, como consecuencia de las modificaciones introducidas al artículo 49, letra e) del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+      "published": "2026-12-03",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25356",
+      "matched_keywords": [
+        "emple*",
+        "jornada"
+      ],
+      "matched_codes": [
+        "materia:4553"
+      ]
+    }
+  ],
+  "run": {
+    "sources": [
+      {
+        "id": "eu",
+        "fetched": 55,
+        "new": 47,
+        "errors": []
+      },
+      {
+        "id": "fr",
+        "fetched": 210,
+        "new": 190,
+        "errors": []
+      },
+      {
+        "id": "es",
+        "fetched": 43,
+        "new": 41,
+        "errors": []
+      }
+    ],
+    "counts": {
+      "fetched": 308,
+      "new": 278,
+      "keyword_pass": 10,
+      "deferred_by_cap": 0,
+      "model_pass": 0,
+      "read": 0,
+      "published": 10,
+      "facts_dropped": 0,
+      "fields_not_generated": 0
+    },
+    "cost": {
+      "by_model": {},
+      "estimated_usd": 0.0,
+      "price_table_date": ""
+    }
+  },
+  "disclaimer": "Not legal advice. law-radar flags and summarises official texts. Read the source before acting.",
+  "attribution": "Sources: EUR-Lex / Publications Office of the EU (CC BY 4.0); DILA, Journal officiel (Licence Ouverte 2.0); Basado en datos de la Agencia Estatal Boletín Oficial del Estado."
+}
