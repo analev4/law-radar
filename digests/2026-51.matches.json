@@ -1,0 +1,375 @@
+{
+ "week": "2026-W51",
+ "window": {
+  "since": "2026-12-06",
+  "until": "2026-12-15"
+ },
+ "counts": {
+  "fetched": 325,
+  "new": 299,
+  "keyword_pass": 11
+ },
+ "documents": [
+  {
+   "id": "eu:32026R2697",
+   "source": "eu",
+   "market": "EU",
+   "native_id": "32026R2697",
+   "title": "Regulation (EU) 2026/2697 of the European Parliament and of the Council of 25 November 2026 on a public interface, connected to the Internal Market Information System, for the declaration of the posting of workers and amending Regulation (EU) No 1024/2012",
+   "language": "en",
+   "doc_type": "Regulation",
+   "published": "2026-12-10",
+   "entry_into_force": "2027-03-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2697",
+   "text_url": "http://publications.europa.eu/resource/celex/32026R2697",
+   "classification": {
+    "eurovoc": [
+     "206",
+     "4359",
+     "5070",
+     "616",
+     "1946",
+     "3011",
+     "2019",
+     "c_6f7bbe63",
+     "c_9eb9cbaa",
+     "c_e45400c4"
+    ],
+    "eurovoc_labels": [
+     "administrative cooperation",
+     "information system",
+     "administrative formalities",
+     "exchange of information",
+     "labour mobility",
+     "cross-frontier data flow",
+     "multilingualism",
+     "digital single market",
+     "posted worker",
+     "application programming interface"
+    ],
+    "directory": [
+     "052020",
+     "132060",
+     "133005"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055202117",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055202117",
+   "title": "Arrêté du 4 décembre 2026 modifiant l'arrêté du 9 mai 2017 fixant le salaire minimum des journalistes professionnels auteurs d'images fixes rémunérés à la pige",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-08",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202117",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261208-215442.tar.gz#JORFTEXT000055202117",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de la culture"
+    ],
+    "department": [
+     "Ministère de la culture"
+    ],
+    "nor": [
+     "MICE2631892A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055222197",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055222197",
+   "title": "Décret n° 2026-1139 du 8 décembre 2026 modifiant le décret n° 2026-995 du 27 octobre 2026 portant création d'une aide exceptionnelle à destination des entreprises de moins de deux cent cinquante salariés ayant subi des dommages lors des troubles urbains intervenus en marge des manifestations des 17 et 18 octobre 2026",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-10",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222197",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261210-221953.tar.gz#JORFTEXT000055222197",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSD2630953D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055222599",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055222599",
+   "title": "Arrêté du 4 décembre 2026 portant application à l'établissement national des produits de l'agriculture et de la mer (FranceAgriMer) du décret n° 2016-1073 du 3 août 2016 relatif à la mise à disposition et à la conservation sur support électronique des bulletins de paie et de solde des agents publics et des bulletins de paie de certains agents de droit privé",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-10",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222599",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261210-221953.tar.gz#JORFTEXT000055222599",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "department": [
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "nor": [
+     "AGRS2614657A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055233614",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055233614",
+   "title": "Arrêté du 2 décembre 2026 portant renouvellement de l'agrément de la société pour la perception de la rémunération de la copie privée audiovisuelle et sonore",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-11",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233614",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261211-002441.tar.gz#JORFTEXT000055233614",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de la culture"
+    ],
+    "department": [
+     "Ministère de la culture"
+    ],
+    "nor": [
+     "MICB2631681A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055240400",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055240400",
+   "title": "Arrêté du 11 décembre 2026 fixant la rémunération complémentaire de La Banque Postale au titre des obligations qui lui incombent en matière de distribution et de fonctionnement du livret A",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-12",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240400",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261214-215912.tar.gz#JORFTEXT000055240400",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique"
+    ],
+    "department": [
+     "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique"
+    ],
+    "nor": [
+     "ECOT2626716A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055240610",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055240610",
+   "title": "Arrêté du 30 novembre 2026 modifiant l'arrêté du 8 juillet 2019 relatif aux modalités d'imputation de la réduction de cotisations patronales prévue aux articles L. 241-13, L. 241-10 et L. 752-3-2 du code de la sécurité sociale",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-12",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240610",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261214-215912.tar.gz#JORFTEXT000055240610",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'action et des comptes publics"
+    ],
+    "department": [
+     "Ministère de l'action et des comptes publics"
+    ],
+    "nor": [
+     "CPPS2629760A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055241832",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055241832",
+   "title": "Décret n°°2026-1170 du 11 décembre 2026 modifiant le code des transports en matière de suivi et de contrôle de la durée du travail des personnels roulants du transport routier",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-13",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241832",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261214-215912.tar.gz#JORFTEXT000055241832",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère des transports"
+    ],
+    "department": [
+     "Ministère des transports"
+    ],
+    "nor": [
+     "TRAT2427637D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055253151",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055253151",
+   "title": "Arrêté du 11 décembre 2026 fixant le montant des dotations mentionnées à l'article R. 6123-25 du code du travail pour l'exercice 2027",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-15",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253151",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261215-004448.tar.gz#JORFTEXT000055253151",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSD2633081A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-25972",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-25972",
+   "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo estatal de clubes náuticos y actividades náutico-deportivas.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-10",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25972",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25972",
+   "classification": {
+    "materias": [
+     "58",
+     "1684",
+     "3149",
+     "5146"
+    ],
+    "materias_labels": [
+     "Actividades subacuáticas",
+     "Convenios colectivos",
+     "Embarcaciones deportivas y de recreo",
+     "Navegación marítima"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-26114",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-26114",
+   "title": "Resolución de 3 de diciembre de 2026, de la Tesorería General de la Seguridad Social, por la que se modifica el ámbito territorial de determinadas unidades de recaudación ejecutiva de la Seguridad Social.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-12",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26114",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26114",
+   "classification": {
+    "materias": [
+     "181",
+     "433",
+     "544",
+     "656",
+     "861",
+     "1754",
+     "4743",
+     "4824",
+     "4831",
+     "5876",
+     "6876",
+     "7105"
+    ],
+    "materias_labels": [
+     "Álava",
+     "Baleares",
+     "Cáceres",
+     "Castellón",
+     "Ciudad Real",
+     "Cotización a la Seguridad Social",
+     "Las Palmas",
+     "Lugo",
+     "Madrid",
+     "Recaudación",
+     "Tesorería General de la Seguridad Social",
+     "Valencia"
+    ],
+    "department": [
+     "Ministerio de Inclusión, Seguridad Social y Migraciones"
+    ],
+    "headings": [
+     "I. Disposiciones generales",
+     "Seguridad Social"
+    ],
+    "section": [
+     "1"
+    ]
+   },
+   "transposes": []
+  }
+ ]
+}
