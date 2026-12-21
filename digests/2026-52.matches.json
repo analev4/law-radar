@@ -1,0 +1,675 @@
+{
+ "week": "2026-W52",
+ "window": {
+  "since": "2026-12-14",
+  "until": "2026-12-21"
+ },
+ "counts": {
+  "fetched": 409,
+  "new": 370,
+  "keyword_pass": 20
+ },
+ "documents": [
+  {
+   "id": "eu:32026R2723",
+   "source": "eu",
+   "market": "EU",
+   "native_id": "32026R2723",
+   "title": "Commission Implementing Regulation (EU) 2026/2723 of 14 December 2026 specifying the data sets and metadata to be transmitted pursuant to Regulation (EU) 2025/2458 of the European Parliament and of the Council",
+   "language": "en",
+   "doc_type": "Regulation",
+   "published": "2026-12-15",
+   "entry_into_force": "2027-01-04",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2723",
+   "text_url": "http://publications.europa.eu/resource/celex/32026R2723",
+   "classification": {
+    "eurovoc": [
+     "1895",
+     "6030",
+     "616",
+     "1690",
+     "4258",
+     "4259",
+     "2908",
+     "2907",
+     "c_40f54e0c",
+     "51620"
+    ],
+    "eurovoc_labels": [
+     "statistical method",
+     "data collection",
+     "exchange of information",
+     "housing",
+     "EU statistics",
+     "population statistics",
+     "population census",
+     "census",
+     "metadata",
+     "dataset"
+    ],
+    "directory": [
+     "0507"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "eu:32026R2754",
+   "source": "eu",
+   "market": "EU",
+   "native_id": "32026R2754",
+   "title": "Commission Regulation (EU) 2026/2754 of 16 December 2026 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards carcinogens, germ cell mutagens or reproductive toxicants subject to restrictions",
+   "language": "en",
+   "doc_type": "Regulation",
+   "published": "2026-12-17",
+   "entry_into_force": "2027-01-06",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2754",
+   "text_url": "http://publications.europa.eu/resource/celex/32026R2754",
+   "classification": {
+    "eurovoc": [
+     "2428",
+     "2739",
+     "3135",
+     "3730",
+     "5451",
+     "4307",
+     "4545",
+     "2213",
+     "7135"
+    ],
+    "eurovoc_labels": [
+     "lead",
+     "chemical product",
+     "toxic substance",
+     "health risk",
+     "market approval",
+     "carcinogenic substance",
+     "nitrogen",
+     "oxide",
+     "reproductive health"
+    ],
+    "directory": [
+     "05202010",
+     "133018",
+     "15102050"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "eu:32026R2758",
+   "source": "eu",
+   "market": "EU",
+   "native_id": "32026R2758",
+   "title": "Commission Implementing Regulation (EU) 2026/2758 of 16 December 2026 amending Regulation (EU) No 965/2012 as regards operations control personnel and extended diversion time operations",
+   "language": "en",
+   "doc_type": "Regulation",
+   "published": "2026-12-17",
+   "entry_into_force": "2027-01-06",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2758",
+   "text_url": "http://publications.europa.eu/resource/celex/32026R2758",
+   "classification": {
+    "eurovoc": [
+     "1074",
+     "4408",
+     "5887",
+     "2039",
+     "2352",
+     "172",
+     "3645",
+     "4318",
+     "1033",
+     "c_ea3f5ed2"
+    ],
+    "eurovoc_labels": [
+     "vocational training",
+     "civil aviation",
+     "air safety",
+     "air traffic",
+     "crew",
+     "air traffic control",
+     "technical specification",
+     "transport authorisation",
+     "aircraft fleet",
+     "aerostat"
+    ],
+    "directory": [
+     "074030"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055260043",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055260043",
+   "title": "Décret n° 2026-1179 du 15 décembre 2026 modifiant le taux de cotisation du régime de prestations maladie en espèces des professionnels libéraux et fixant pour 2026 les paramètres des régimes d'assurance vieillesse complémentaire et d'assurance invalidité-décès des professionnels libéraux et des artistes-auteurs",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-16",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261216-221227.tar.gz#JORFTEXT000055260043",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSS2631957D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055273082",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055273082",
+   "title": "Arrêté du 12 décembre 2026 portant extension de l'accord interprofessionnel conclu le 1er juillet 2026 dans le cadre d'InterProchasse relatif à l'établissement d'une cotisation interprofessionnelle dans la filière du gibier de chasse",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-17",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273082",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261217-214803.tar.gz#JORFTEXT000055273082",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "department": [
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "nor": [
+     "AGRT2604321A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055273091",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055273091",
+   "title": "Arrêté du 12 décembre 2026 relatif à l'extension de l'accord interprofessionnel conclu dans le cadre du Centre national interprofessionnel de l'économie laitière portant création d'une cotisation pour le financement d'actions au bénéfice de l'interprofession",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-17",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273091",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261217-214803.tar.gz#JORFTEXT000055273091",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "department": [
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "nor": [
+     "AGRT2631910A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055273108",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055273108",
+   "title": "Arrêté du 18 août 2026 modifiant l'arrêté du 18 octobre 2022 portant création d'un traitement de données à caractère personnel dénommé « Répertoire national des identifiants élèves, étudiants et apprentis » (RNIE)",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-17",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273108",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261217-214803.tar.gz#JORFTEXT000055273108",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'éducation nationale"
+    ],
+    "department": [
+     "Ministère de l'éducation nationale"
+    ],
+    "nor": [
+     "MENP2621546A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055273344",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055273344",
+   "title": "Arrêté du 9 décembre 2026 relatif à la délivrance des reçus attestant du versement de la participation des employeurs à l'effort de construction, de la participation supplémentaire des employeurs à l'effort de construction et de la participation des employeurs agricoles à l'effort de construction",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-17",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273344",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261217-214803.tar.gz#JORFTEXT000055273344",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de la ville et du logement"
+    ],
+    "department": [
+     "Ministère de la ville et du logement"
+    ],
+    "nor": [
+     "VLOL2632482A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055279332",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055279332",
+   "title": "Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-18",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261218-213518.tar.gz#JORFTEXT000055279332",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSX2634010D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055296448",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055296448",
+   "title": "Arrêté du 10 décembre 2026 portant extension d'accords régionaux (Centre-Val de Loire) conclus dans le cadre de la convention collective nationale des ouvriers employés par les entreprises du bâtiment non visées par le décret du 1er mars 1962 (entreprises occupant plus de 10 salariés) (nos 1596 et 1597) et de la convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment (n° 2609)",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-19",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296448",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261219-212351.tar.gz#JORFTEXT000055296448",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Conventions collectives",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRST2633282A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055296540",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055296540",
+   "title": "Arrêté du 11 décembre 2026 portant extension d'accords régionaux (Pays de la Loire) conclus dans le cadre des conventions collectives nationales des ouvriers employés par les entreprises du bâtiment visées et non visées par le décret du 1er mars 1962 (entreprises occupant jusqu'à 10 salariés et entreprises occupant plus de 10 salariés) (nos 1596 et 1597) et de la convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment (n° 2609)",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-19",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296540",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261219-212351.tar.gz#JORFTEXT000055296540",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Conventions collectives",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRST2633286A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055296653",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055296653",
+   "title": "Arrêté du 16 décembre 2026 portant extension d'accords régionaux (Grand Est) conclus dans le cadre des conventions collectives nationales des ouvriers employés par les entreprises du bâtiment visées et non visées par le décret du 1er mars 1962 (entreprises occupant jusqu'à 10 salariés et entreprises occupant plus de 10 salariés) (nos 1596 et 1597) et de la convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment (n° 2609)",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-19",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296653",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261219-212351.tar.gz#JORFTEXT000055296653",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Conventions collectives",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRST2633287A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055297582",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055297582",
+   "title": "Arrêté du 11 décembre 2026 portant extension pour l'année 2026 de l'accord interprofessionnel de financement relatif au montant des cotisations et de son avenant annuel pour 2026 conclus dans le cadre du Comité interprofessionnel des produits de l'aquaculture (CIPA)",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-20",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297582",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261220-212727.tar.gz#JORFTEXT000055297582",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature"
+    ],
+    "department": [
+     "Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature"
+    ],
+    "nor": [
+     "TECM2633407A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055298054",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055298054",
+   "title": "Décret n° 2026-1213 du 18 décembre 2026 relatif aux modalités de mise en œuvre du prélèvement direct par les plateformes numériques des cotisations et contributions sociales dues par les micro-entrepreneurs et à la lutte contre la fraude aux cotisations sociales",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-20",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261220-212727.tar.gz#JORFTEXT000055298054",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'action et des comptes publics"
+    ],
+    "department": [
+     "Ministère de l'action et des comptes publics"
+    ],
+    "nor": [
+     "CPPS2629822D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-26373",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-26373",
+   "title": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+   "language": "es",
+   "doc_type": "Real Decreto-ley",
+   "published": "2026-12-16",
+   "entry_into_force": "2026-12-16",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26373",
+   "classification": {
+    "materias": [
+     "862",
+     "1754",
+     "1758",
+     "4468",
+     "5117",
+     "5541",
+     "5935",
+     "6499",
+     "6518"
+    ],
+    "materias_labels": [
+     "Clases Pasivas",
+     "Cotización a la Seguridad Social",
+     "Créditos Extraordinarios y Suplementarios",
+     "Instituto Social de las Fuerzas Armadas",
+     "Mutualidad General de Funcionarios Civiles del Estado",
+     "Pensiones",
+     "Régimen General de la Seguridad Social",
+     "Seguridad Social",
+     "Seguro obligatorio de vejez e invalidez"
+    ],
+    "department": [
+     "Jefatura del Estado"
+    ],
+    "headings": [
+     "I. Disposiciones generales",
+     "Medidas urgentes"
+    ],
+    "section": [
+     "1"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-26479",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-26479",
+   "title": "Resolución de 14 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se aprueba la lista de sustancias y métodos prohibidos en el deporte.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-18",
+   "entry_into_force": "2027-01-01",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26479",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26479",
+   "classification": {
+    "materias": [
+     "2425",
+     "3094"
+    ],
+    "materias_labels": [
+     "Deporte",
+     "Dopaje"
+    ],
+    "department": [
+     "Ministerio de Educación, Formación Profesional y Deportes"
+    ],
+    "headings": [
+     "I. Disposiciones generales",
+     "Dopaje"
+    ],
+    "section": [
+     "1"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-26560",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-26560",
+   "title": "Resolución de 2 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de Verallia Spain, SA, Fábricas.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-18",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26560",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26560",
+   "classification": {
+    "materias": [
+     "1684",
+     "4152"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Industria del vidrio"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-26561",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-26561",
+   "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el II Convenio colectivo de Partnerwork Solution, SLU.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-18",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26561",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26561",
+   "classification": {
+    "materias": [
+     "1684",
+     "3181"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Empresas de servicios"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-26645",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-26645",
+   "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del X Convenio colectivo de Iberia LAE, SA, Operadora y sus tripulantes pilotos.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-19",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26645",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26645",
+   "classification": {
+    "materias": [
+     "1684",
+     "4046",
+     "5148",
+     "5581"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Iberia Líneas Aéreas de España",
+     "Negociación colectiva",
+     "Pilotos de aviación"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-26646",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-26646",
+   "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de Zurich Insurance Europe AG, Sucursal en España; Zurich Vida, Compañía de Seguros y Reaseguros, SA, Sociedad Unipersonal; Zurich Services AIE; y Serviaide, SAU.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-19",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26646",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26646",
+   "classification": {
+    "materias": [
+     "1684",
+     "3229",
+     "6521"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Entidades aseguradoras",
+     "Seguros"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  }
+ ]
+}
