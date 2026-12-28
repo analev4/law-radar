@@ -1,0 +1,762 @@
+{
+ "week": "2026-W53",
+ "window": {
+  "since": "2026-12-20",
+  "until": "2026-12-28"
+ },
+ "counts": {
+  "fetched": 396,
+  "new": 329,
+  "keyword_pass": 24
+ },
+ "documents": [
+  {
+   "id": "fr:JORFTEXT000055309108",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055309108",
+   "title": "Décret n° 2026-1214 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-22",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-213619.tar.gz#JORFTEXT000055309108",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRST2614523D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055309139",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055309139",
+   "title": "Décret n° 2026-1215 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-22",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-213619.tar.gz#JORFTEXT000055309139",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRST2619791D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055310172",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055310172",
+   "title": "Arrêté du 17 décembre 2026 portant extension de l'avenant n° 10 du 10 octobre 2025 à l'accord du 14 décembre 2015 relatif au régime de frais de santé des salariés intérimaires",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-22",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310172",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-213619.tar.gz#JORFTEXT000055310172",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Conventions collectives",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSS2634765A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055310182",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055310182",
+   "title": "Arrêté du 17 décembre 2026 portant extension de l'avenant n° 11 du 10 juillet 2026 à l'accord du 14 décembre 2015 relatif au régime de frais de santé des salariés intérimaires",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-22",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055310182",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-213619.tar.gz#JORFTEXT000055310182",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Conventions collectives",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSS2634782A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055317993",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055317993",
+   "title": "Arrêté du 14 décembre 2026 modifiant l'arrêté du 7 octobre 2011 fixant la rémunération des agents publics participant à titre accessoire à des activités de formation et de recrutement pour le ministère de l'intérieur, de l'outre-mer, des collectivités territoriales et de l'immigration",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-23",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055317993",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261223-220122.tar.gz#JORFTEXT000055317993",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'intérieur"
+    ],
+    "department": [
+     "Ministère de l'intérieur"
+    ],
+    "nor": [
+     "INTH2633698A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055318396",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055318396",
+   "title": "Arrêté du 18 décembre 2026 portant fixation pour l'année 2027 du montant des cotisations dues au titre du régime de l'assurance obligatoire des non-salariés agricoles contre les accidents du travail et les maladies professionnelles et le montant de la part des cotisations affectée à chaque catégorie de dépenses de ce régime, en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Mayotte",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-23",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318396",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261223-220122.tar.gz#JORFTEXT000055318396",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "department": [
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "nor": [
+     "AGRS2633897A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055333109",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055333109",
+   "title": "Arrêté du 21 décembre 2026 portant agrément d'organismes compétents pour la formation aux travaux sous tension sur les installations électriques visés à l'article R. 4544-11 du code du travail",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-24",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333109",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261224-221423.tar.gz#JORFTEXT000055333109",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRST2632296A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055333168",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055333168",
+   "title": "Décret n° 2026-1240 du 22 décembre 2026 révisant le barème des saisies et cessions des rémunérations",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-24",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333168",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261224-221423.tar.gz#JORFTEXT000055333168",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de la justice"
+    ],
+    "department": [
+     "Ministère de la justice"
+    ],
+    "nor": [
+     "JUSC2631708D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055333295",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055333295",
+   "title": "Décret n° 2026-1241 du 22 décembre 2026 relatif au recouvrement des indus de prestations de vieillesse des personnes non salariées des professions agricoles",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-24",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333295",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261224-221423.tar.gz#JORFTEXT000055333295",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "department": [
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "nor": [
+     "AGRS2628734D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055333703",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055333703",
+   "title": "Décret n° 2026-1245 du 22 décembre 2026 portant création d'une indemnité de maintien de la rémunération des fonctionnaires affectés au sein de l'Autorité de sûreté nucléaire et de radioprotection à l'issue d'un recrutement réservé exceptionnel",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-24",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333703",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261224-221423.tar.gz#JORFTEXT000055333703",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'action et des comptes publics"
+    ],
+    "department": [
+     "Ministère de l'action et des comptes publics"
+    ],
+    "nor": [
+     "CPPF2631667D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055345909",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055345909",
+   "title": "Décret n° 2026-1250 du 22 décembre 2026 relatif aux motifs légitimes justifiant l'absence du titulaire du compte personnel de formation aux évaluations et épreuves d'examen mentionnées au troisième alinéa du I de l'article L. 6323-6 du code du travail",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-26",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261226-212654.tar.gz#JORFTEXT000055345909",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSD2627978D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055346251",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055346251",
+   "title": "Arrêté du 21 décembre 2026 modifiant l'arrêté du 28 novembre 2025 portant extension de l'accord interprofessionnel conclu dans le cadre de l'Association interprofessionnelle des fruits et légumes frais (INTERFEL) et relatif à la cotisation ad valorem",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-26",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346251",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261226-212654.tar.gz#JORFTEXT000055346251",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "department": [
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "nor": [
+     "AGRT2633974A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055347349",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055347349",
+   "title": "Décret n° 2026-1254 du 25 décembre 2026 relatif au modèle et au contenu minimal de la convention prévue à l'article L. 146-9 du code de l'action sociale et des familles entre la maison départementale des personnes handicapées, l'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail",
+   "language": "fr",
+   "doc_type": "Décret",
+   "published": "2026-12-27",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347349",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261227-212704.tar.gz#JORFTEXT000055347349",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRSD2631916D"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055347424",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055347424",
+   "title": "Arrêté du 15 décembre 2026 modifiant l'arrêté du 16 décembre 1999 fixant les taux des cotisations des entreprises du bâtiment et des travaux publics à l'organisme professionnel de prévention du bâtiment et des travaux publics ainsi que le salaire de référence de la contribution due au titre de l'emploi de travailleurs temporaires pour l'année 2009",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-27",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347424",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261227-212704.tar.gz#JORFTEXT000055347424",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère du travail et des solidarités"
+    ],
+    "department": [
+     "Ministère du travail et des solidarités"
+    ],
+    "nor": [
+     "TRST2625302A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055347718",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055347718",
+   "title": "Arrêté du 21 décembre 2026 relatif au taux de rémunération du capital immobilisé pour les projets de production photovoltaïque dans les communes de Maripasoula, de Camopi et de Papaïchton en Guyane",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-27",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347718",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261227-212704.tar.gz#JORFTEXT000055347718",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique"
+    ],
+    "department": [
+     "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique"
+    ],
+    "nor": [
+     "ECOR2634883A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055347878",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055347878",
+   "title": "Arrêté du 23 décembre 2026 portant fixation au titre de l'année 2027 des taux de cotisations dues au régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles et de la part des cotisations affectées à chaque catégorie de dépenses de ce régime",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-27",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347878",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261227-212704.tar.gz#JORFTEXT000055347878",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "department": [
+     "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire"
+    ],
+    "nor": [
+     "AGRS2634771A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "fr:JORFTEXT000055347984",
+   "source": "fr",
+   "market": "FR",
+   "native_id": "JORFTEXT000055347984",
+   "title": "Arrêté du 22 décembre 2026 fixant les soldes pour l'exercice 2025 et les acomptes pour l'exercice 2026 de la compensation en matière d'assurance contre les accidents du travail et les maladies professionnelles entre le régime général et le régime des salariés agricoles",
+   "language": "fr",
+   "doc_type": "Arrêté",
+   "published": "2026-12-27",
+   "entry_into_force": null,
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347984",
+   "text_url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261227-212704.tar.gz#JORFTEXT000055347984",
+   "classification": {
+    "headings": [
+     "Journal officiel \"Lois et Décrets\"",
+     "Décrets, arrêtés, circulaires",
+     "Textes généraux",
+     "Ministère de l'action et des comptes publics"
+    ],
+    "department": [
+     "Ministère de l'action et des comptes publics"
+    ],
+    "nor": [
+     "CPPS2634714A"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-27038",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-27038",
+   "title": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-24",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27038",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27038",
+   "classification": {
+    "materias": [
+     "862",
+     "1754",
+     "1758",
+     "4468",
+     "5117",
+     "5541",
+     "5935",
+     "6499",
+     "6518"
+    ],
+    "materias_labels": [
+     "Clases Pasivas",
+     "Cotización a la Seguridad Social",
+     "Créditos Extraordinarios y Suplementarios",
+     "Instituto Social de las Fuerzas Armadas",
+     "Mutualidad General de Funcionarios Civiles del Estado",
+     "Pensiones",
+     "Régimen General de la Seguridad Social",
+     "Seguridad Social",
+     "Seguro obligatorio de vejez e invalidez"
+    ],
+    "department": [
+     "Cortes Generales"
+    ],
+    "headings": [
+     "I. Disposiciones generales",
+     "Medidas urgentes"
+    ],
+    "section": [
+     "1"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-27039",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-27039",
+   "title": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-24",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27039",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27039",
+   "classification": {
+    "materias": [
+     "3478",
+     "3599",
+     "3857",
+     "4553",
+     "273",
+     "6278",
+     "6499",
+     "6909",
+     "6910"
+    ],
+    "materias_labels": [
+     "Estatuto de los Trabajadores",
+     "Familia",
+     "Funcionarios públicos",
+     "Jornada laboral",
+     "Nacimientos",
+     "Sanidad",
+     "Seguridad Social",
+     "Trabajadores",
+     "Trabajo"
+    ],
+    "department": [
+     "Cortes Generales"
+    ],
+    "headings": [
+     "I. Disposiciones generales",
+     "Medidas urgentes"
+    ],
+    "section": [
+     "1"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-27223",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-27223",
+   "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del III Convenio colectivo profesional entre la Entidad Pública Empresarial ENAIRE y el colectivo de controladores de tránsito aéreo.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-25",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27223",
+   "classification": {
+    "materias": [
+     "101",
+     "1681",
+     "1684"
+    ],
+    "materias_labels": [
+     "Aeropuertos Españoles y Navegación Aérea",
+     "Controladores aéreos",
+     "Convenios colectivos"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-27224",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-27224",
+   "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica la Sentencia de la Sala de lo Social de la Audiencia Nacional relativa al I Convenio colectivo de Ryanair DAC en España, para el colectivo de tripulantes de cabina de pasajeros.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-25",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27224",
+   "classification": {
+    "materias": [
+     "1684",
+     "6933",
+     "6983"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Transportes aéreos",
+     "Tripulación"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-27225",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-27225",
+   "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo Marco de Sidenor Aceros Especiales, SLU, Sidenor Bright Steels, SL, y Sidenor Investigación y Desarrollo, SA.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-25",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27225",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27225",
+   "classification": {
+    "materias": [
+     "1684",
+     "6643"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Siderurgia"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-27226",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-27226",
+   "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el V Convenio colectivo de Cash Converters España, SL, y sociedades vinculadas.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-25",
+   "entry_into_force": "2027-01-01",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27226",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27226",
+   "classification": {
+    "materias": [
+     "1684",
+     "3442"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Establecimientos comerciales"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  },
+  {
+   "id": "es:BOE-A-2026-27227",
+   "source": "es",
+   "market": "ES",
+   "native_id": "BOE-A-2026-27227",
+   "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del II Convenio colectivo de pilotos de Norwegian Air Resources Spain, SL.",
+   "language": "es",
+   "doc_type": "Resolución",
+   "published": "2026-12-25",
+   "entry_into_force": null,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27227",
+   "text_url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27227",
+   "classification": {
+    "materias": [
+     "1684",
+     "5581",
+     "6933"
+    ],
+    "materias_labels": [
+     "Convenios colectivos",
+     "Pilotos de aviación",
+     "Transportes aéreos"
+    ],
+    "department": [
+     "Ministerio de Trabajo y Economía Social"
+    ],
+    "headings": [
+     "III. Otras disposiciones",
+     "Convenios colectivos de trabajo"
+    ],
+    "section": [
+     "3"
+    ]
+   },
+   "transposes": []
+  }
+ ]
+}
